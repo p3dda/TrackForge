@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Forge clean GPX tracks - strip waypoints from GPX files and Komoot tours"
 requires-python = ">=3.12"
 dependencies = [
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "reflex==0.11.0",
 ]
 
@@ -12,7 +12,7 @@ dependencies = [
 dev = [
     "playwright>=1.65.2",
     "pytest>=9.2.0",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
 ]
 
 [tool.pytest.ini_options]
