@@ -8,8 +8,8 @@
   "dependencies": {
     "@radix-ui/themes": "3.3.0",
     "@react-router/node": "8.5.5",
-    "isbot": "5.2.10",
-    "lucide-react": "1.96.0",
+    "isbot": "5.2.11",
+    "lucide-react": "1.97.0",
     "react": "19.3.1",
     "react-debounce-input": "3.3.0",
     "react-dom": "19.3.1",
